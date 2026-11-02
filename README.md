@@ -26,6 +26,9 @@
 |---|---|
 | **brikoul-platform** | A local marketplace platform for Dakhla |
 | **Bex Coffee Dakhla** | Client work at Code Twin — the digital presence of a specialty coffee shop |
+| [**Blade of Shadows**](https://github.com/mohmedsrii123-lgtm/blade-of-shadows) | A 2D pixel-art platformer game built in C++ with SDL2 |
+| [**Code Twin Portfolio**](https://github.com/mohmedsrii123-lgtm/code-twin-portfolio) | The portfolio website of Code Twin, the web, photo & motion startup |
+
 
 Portfolio: https://mohamedsrai.netlify.app
 
