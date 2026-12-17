@@ -41,9 +41,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/v3/stack-dark.svg?v=5">
-  <source media="(prefers-color-scheme: light)" srcset="assets/v3/stack-light.svg?v=5">
-  <img alt="Tech stack" src="assets/v3/stack-dark.svg?v=5" width="860">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/v3/stack-dark.svg?v=2?v=5">
+  <source media="(prefers-color-scheme: light)" srcset="assets/v3/stack-light.svg?v=2?v=5">
+  <img alt="Tech stack" src="assets/v3/stack-dark.svg?v=2?v=5" width="860">
 </picture>
 
 </div>
@@ -115,9 +115,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/v3/links-dark.svg?v=5">
-  <source media="(prefers-color-scheme: light)" srcset="assets/v3/links-light.svg?v=5">
-  <img alt="Links" src="assets/v3/links-dark.svg?v=5" width="860">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/v3/links-dark.svg?v=2?v=5">
+  <source media="(prefers-color-scheme: light)" srcset="assets/v3/links-light.svg?v=2?v=5">
+  <img alt="Links" src="assets/v3/links-dark.svg?v=2?v=5" width="860">
 </picture>
 
 <p>
