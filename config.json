@@ -86,67 +86,12 @@
   "Blender",
   "Git"
  ],
- "statsSample": true,
- "stats": [
-  {
-   "label": "Repositories",
-   "value": 24
-  },
-  {
-   "label": "Contributions",
-   "value": 312
-  },
-  {
-   "label": "Followers",
-   "value": 48
-  },
-  {
-   "label": "Following",
-   "value": 36
-  },
-  {
-   "label": "Stars earned",
-   "value": 17
-  },
-  {
-   "label": "Pull requests",
-   "value": 42
-  }
- ],
- "languagesSample": true,
- "languages": [
-  {
-   "name": "JavaScript",
-   "pct": 38,
-   "color": "#f7df1e"
-  },
-  {
-   "name": "HTML",
-   "pct": 24,
-   "color": "#e34c26"
-  },
-  {
-   "name": "CSS",
-   "pct": 16,
-   "color": "#563d7c"
-  },
-  {
-   "name": "PHP",
-   "pct": 12,
-   "color": "#4f5d95"
-  },
-  {
-   "name": "C++",
-   "pct": 10,
-   "color": "#f34b7d"
-  }
- ],
- "streakSample": true,
- "streak": {
-  "current": 12,
-  "longest": 34,
-  "total": 312
- },
+
+ "stats": [{"label": "Repositories", "value": 9}, {"label": "Stars earned", "value": 21}, {"label": "Followers", "value": 9}, {"label": "Following", "value": 5}],
+
+ "languages": [{"name": "JavaScript", "color": "#F1E05A"}, {"name": "HTML", "color": "#E34C26"}, {"name": "CSS", "color": "#563D7C"}, {"name": "C++", "color": "#F34B7D"}],
+
+ "streak": {"current": 1, "longest": 2},
  "projects": [
   {
    "name": "Bex Coffee",
@@ -196,5 +141,5 @@
   }
  ],
  "footer": "$ git push origin main \u2014 building in public, one square at a time",
- "usernameNote": "CONFIRM before publishing: GitHub username placeholder"
+
 }
