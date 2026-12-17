@@ -1,0 +1,200 @@
+{
+ "username": "mohamedsrai",
+ "nameLines": [
+  "MOHAMED",
+  "SRAI"
+ ],
+ "tagline": "Game developer building web, photo and motion",
+ "location": "Laayoune / Dakhla, Morocco",
+ "role": "Co-founder of CodeTwin \u00b7 Digital Development student at CMC Dakhla",
+ "portraitGrid": [
+  "0000000000000000000000000000000000000000",
+  "0000000000000000000000000000000000000000",
+  "0000000000000005444345000000000000000000",
+  "0000000000000432343223450000000000000000",
+  "0000000000004333332222235000000000000000",
+  "0000000000043423211111222500000000000000",
+  "0000000000512334211111135400000000000000",
+  "0000000000313453122332134240000000000000",
+  "0000000000232123332323222230000000000000",
+  "0000000005321234555543123330000000000000",
+  "0000000005111331244555422330000000000000",
+  "0000000004122443113444441130000000000000",
+  "0000000003123321223311122140000000000000",
+  "0000000043234433323212333140000000000000",
+  "0000000422344344335221223150000000000000",
+  "0000005122344543445334342200000000000000",
+  "0000053113354555422334432350000000000000",
+  "0000041112445555433454333240000000000000",
+  "0000041111145553333555432250000000000000",
+  "0000004211145554443454321300000000000000",
+  "0000000053135554313454213500000000000000",
+  "0000000000522555544543240000000000000000",
+  "0000000000431255455431400000000000000000",
+  "0000000000444111233123000000000000000000",
+  "0000055444344211111242334545000000000000",
+  "0005311111145331122341111111500000000000",
+  "0004212111145434433431111112300000000000",
+  "0042212111234542344421112113230000000000",
+  "0322111112343553444333111121113000000000",
+  "5211222111243545534422111211112000000000",
+  "5111111222122545443221111111111500000000",
+  "2111111112111323332121111111111135000000",
+  "2211111111121111111121111111111222340000",
+  "2221111111111111111111111111112222234000",
+  "2111121111111111111111111111122222222500",
+  "1111121111111111111111111111122222221300",
+  "1121222112111111111111111111121112112250",
+  "1122222211211111121111111222111112112240",
+  "1122122221111211122121121222111112111220",
+  "1121122222111111122211211222111121111215"
+ ],
+ "about": [
+  {
+   "hash": "a1b2c3d",
+   "text": "(HEAD -> main) building CodeTwin \u2014 web, photo, motion",
+   "when": "today"
+  },
+  {
+   "hash": "e4f5a6b",
+   "text": "learning React at CMC Dakhla",
+   "when": "this week"
+  },
+  {
+   "hash": "c7d8e9f",
+   "text": "shipped Bex Coffee digital presence",
+   "when": "last week"
+  },
+  {
+   "hash": "1a2b3c4",
+   "text": "built Brikoul marketplace for Dakhla",
+   "when": "2026"
+  },
+  {
+   "hash": "5d6e7f8",
+   "text": "init: game developer, robotics, artist",
+   "when": "2024"
+  }
+ ],
+ "stack": [
+  "JavaScript",
+  "React",
+  "PHP",
+  "MySQL",
+  "HTML/CSS",
+  "Godot",
+  "Blender",
+  "Git"
+ ],
+ "statsSample": true,
+ "stats": [
+  {
+   "label": "Repositories",
+   "value": 24
+  },
+  {
+   "label": "Contributions",
+   "value": 312
+  },
+  {
+   "label": "Followers",
+   "value": 48
+  },
+  {
+   "label": "Following",
+   "value": 36
+  },
+  {
+   "label": "Stars earned",
+   "value": 17
+  },
+  {
+   "label": "Pull requests",
+   "value": 42
+  }
+ ],
+ "languagesSample": true,
+ "languages": [
+  {
+   "name": "JavaScript",
+   "pct": 38,
+   "color": "#f7df1e"
+  },
+  {
+   "name": "HTML",
+   "pct": 24,
+   "color": "#e34c26"
+  },
+  {
+   "name": "CSS",
+   "pct": 16,
+   "color": "#563d7c"
+  },
+  {
+   "name": "PHP",
+   "pct": 12,
+   "color": "#4f5d95"
+  },
+  {
+   "name": "C++",
+   "pct": 10,
+   "color": "#f34b7d"
+  }
+ ],
+ "streakSample": true,
+ "streak": {
+  "current": 12,
+  "longest": 34,
+  "total": 312
+ },
+ "projects": [
+  {
+   "name": "Bex Coffee",
+   "desc": "Caf\u00e9 website and digital presence in Dakhla.",
+   "tag": "Web \u00b7 Design",
+   "stars": 0
+  },
+  {
+   "name": "Brikoul",
+   "desc": "Marketplace platform built for local services in Dakhla.",
+   "tag": "Web \u00b7 Platform",
+   "stars": 0
+  },
+  {
+   "name": "CodeTwin",
+   "desc": "Web, photo and motion studio co-founded with Hafid.",
+   "tag": "Startup",
+   "stars": 0
+  },
+  {
+   "name": "Nasl Althilal",
+   "desc": "Game project \u2014 interactive worlds and digital art.",
+   "tag": "Game Dev",
+   "stars": 0
+  }
+ ],
+ "links": [
+  {
+   "label": "Instagram",
+   "handle": "@med_sr01",
+   "url": "https://www.instagram.com/med_sr01"
+  },
+  {
+   "label": "GitHub",
+   "handle": "@mohamedsrai",
+   "url": "https://github.com/mohamedsrai"
+  },
+  {
+   "label": "LinkedIn",
+   "handle": "Mohamed Srai",
+   "url": "https://www.linkedin.com/in/mohamed-srai-67a870437/"
+  },
+  {
+   "label": "Email",
+   "handle": "mohmedsrii123@gmail.com",
+   "url": "mailto:mohmedsrii123@gmail.com"
+  }
+ ],
+ "footer": "$ git push origin main \u2014 building in public, one square at a time",
+ "usernameNote": "CONFIRM before publishing: GitHub username placeholder"
+}
