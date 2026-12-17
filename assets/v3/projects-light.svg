@@ -1,44 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="322" viewBox="0 0 860 322" role="img">
-<style>
- text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
- .mono{font-family:'SF Mono',Consolas,'Liberation Mono',monospace}
- .pop{transform-box:fill-box;transform-origin:center;animation:pop .45s cubic-bezier(.2,1.4,.4,1) both}
- @keyframes pop{from{transform:scale(0);opacity:0}to{transform:scale(1);opacity:1}}
- .fade{animation:fade .7s ease both}
- @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
- .flip{transform-box:fill-box;transform-origin:center;animation:flip .6s ease both}
- @keyframes flip{from{transform:scaleX(0);opacity:0}to{transform:scaleX(1);opacity:1}}
- .rise{transform-box:fill-box;transform-origin:bottom;animation:rise .8s cubic-bezier(.2,1,.3,1) both}
- @keyframes rise{from{transform:scaleY(0)}to{transform:scaleY(1)}}
- .draw{stroke-dasharray:600;stroke-dashoffset:600;animation:draw 1.4s ease both}
- @keyframes draw{to{stroke-dashoffset:0}}
- 
-</style>
-<rect x="1" y="1" width="858" height="320" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1.5"/>
-<rect x="32" y="32" width="14" height="14" rx="3" fill="#FF2D2D" class="pop"/>
-<text x="56" y="46" font-size="21" font-weight="700" fill="#1E0B0C" class="fade">projects</text><g class="fade" style="animation-delay:0ms">
-<rect x="32" y="72" width="390" height="104" rx="12" fill="#FFF9F4" stroke="#EAD3CC"/>
-<rect x="50" y="90" width="13" height="13" rx="3" fill="#FF2D2D"/>
-<text x="74" y="103" font-size="19" font-weight="700" fill="#1E0B0C">Bex Coffee</text>
-<text x="404" y="103" font-size="13" fill="#7A5E5A" text-anchor="end" class="mono">★ 0</text>
-<text x="50" y="132" font-size="14.5" fill="#7A5E5A">Café website and digital presence in Dakhla.</text>
-<text x="50" y="158" font-size="12.5" fill="#FF2D2D" class="mono">Web · Design</text></g><g class="fade" style="animation-delay:160ms">
-<rect x="438" y="72" width="390" height="104" rx="12" fill="#FFF9F4" stroke="#EAD3CC"/>
-<rect x="456" y="90" width="13" height="13" rx="3" fill="#FF2D2D"/>
-<text x="480" y="103" font-size="19" font-weight="700" fill="#1E0B0C">Brikoul</text>
-<text x="810" y="103" font-size="13" fill="#7A5E5A" text-anchor="end" class="mono">★ 0</text>
-<text x="456" y="132" font-size="14.5" fill="#7A5E5A">Marketplace platform built for local services in Dakhla.</text>
-<text x="456" y="158" font-size="12.5" fill="#FF2D2D" class="mono">Web · Platform</text></g><g class="fade" style="animation-delay:320ms">
-<rect x="32" y="190" width="390" height="104" rx="12" fill="#FFF9F4" stroke="#EAD3CC"/>
-<rect x="50" y="208" width="13" height="13" rx="3" fill="#FF2D2D"/>
-<text x="74" y="221" font-size="19" font-weight="700" fill="#1E0B0C">CodeTwin</text>
-<text x="404" y="221" font-size="13" fill="#7A5E5A" text-anchor="end" class="mono">★ 0</text>
-<text x="50" y="250" font-size="14.5" fill="#7A5E5A">Web, photo and motion studio co-founded with Hafid.</text>
-<text x="50" y="276" font-size="12.5" fill="#FF2D2D" class="mono">Startup</text></g><g class="fade" style="animation-delay:480ms">
-<rect x="438" y="190" width="390" height="104" rx="12" fill="#FFF9F4" stroke="#EAD3CC"/>
-<rect x="456" y="208" width="13" height="13" rx="3" fill="#FF2D2D"/>
-<text x="480" y="221" font-size="19" font-weight="700" fill="#1E0B0C">Nasl Althilal</text>
-<text x="810" y="221" font-size="13" fill="#7A5E5A" text-anchor="end" class="mono">★ 0</text>
-<text x="456" y="250" font-size="14.5" fill="#7A5E5A">Game project — interactive worlds and digital art.</text>
-<text x="456" y="276" font-size="12.5" fill="#FF2D2D" class="mono">Game Dev</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="470" viewBox="0 0 860 470" role="img" aria-label="Featured projects">
+<style>text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.mono{font-family:Consolas,'Liberation Mono',monospace;letter-spacing:2px}</style>
+<rect x="1" y="1" width="858" height="468" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1.5"/>
+<rect x="40" y="36" width="14" height="14" rx="3" fill="#E01B24"/>
+<text x="66" y="50" font-size="21" font-weight="700" fill="#1E0B0C">featured projects</text>
+<text x="820" y="50" font-size="13" fill="#7A5E5A" text-anchor="end" class="mono">06 / STRONGEST WORK</text>
+<line x1="40" y1="76" x2="820" y2="76" stroke="#EAD3CC" stroke-width="1.5"/>
+<g>
+<rect x="40" y="96" width="780" height="60" rx="12" fill="#FFF9F2" stroke="#EAD3CC"/><rect x="64" y="119" width="14" height="14" rx="3" fill="#E01B24"/><text x="96" y="122" font-size="19" font-weight="700" fill="#1E0B0C">SANAD</text><text x="96" y="144" font-size="14" fill="#7A5E5A">Flagship project — general overview only, details on request.</text><text x="796" y="132" font-size="12" fill="#E01B24" text-anchor="end" class="mono">COMMUNITY</text>
+<rect x="40" y="168" width="780" height="60" rx="12" fill="#FFF9F2" stroke="#EAD3CC"/><rect x="64" y="191" width="14" height="14" rx="3" fill="#E01B24"/><text x="96" y="194" font-size="19" font-weight="700" fill="#1E0B0C">Bex Coffee Dakhla</text><text x="96" y="216" font-size="14" fill="#7A5E5A">Breakfast, brunch and specialty coffee website in Dakhla.</text><text x="796" y="204" font-size="12" fill="#E01B24" text-anchor="end" class="mono">WEBSITE</text>
+<rect x="40" y="240" width="780" height="60" rx="12" fill="#FFF9F2" stroke="#EAD3CC"/><rect x="64" y="263" width="14" height="14" rx="3" fill="#E01B24"/><text x="96" y="266" font-size="19" font-weight="700" fill="#1E0B0C">Brikoul</text><text x="96" y="288" font-size="14" fill="#7A5E5A">Local marketplace platform for people in Dakhla.</text><text x="796" y="276" font-size="12" fill="#E01B24" text-anchor="end" class="mono">PLATFORM</text>
+<rect x="40" y="312" width="780" height="60" rx="12" fill="#FFF9F2" stroke="#EAD3CC"/><rect x="64" y="335" width="14" height="14" rx="3" fill="#E01B24"/><text x="96" y="338" font-size="19" font-weight="700" fill="#1E0B0C">CodeTwin</text><text x="96" y="360" font-size="14" fill="#7A5E5A">Web, photo and motion startup based in Dakhla.</text><text x="796" y="348" font-size="12" fill="#E01B24" text-anchor="end" class="mono">STARTUP</text>
+<rect x="40" y="384" width="780" height="60" rx="12" fill="#FFF9F2" stroke="#EAD3CC"/><rect x="64" y="407" width="14" height="14" rx="3" fill="#E01B24"/><text x="96" y="410" font-size="19" font-weight="700" fill="#1E0B0C">Nasl Althilal — Blade of Shadows</text><text x="96" y="432" font-size="14" fill="#7A5E5A">2D pixel-art action-adventure in C++17 with SDL2.</text><text x="796" y="420" font-size="12" fill="#E01B24" text-anchor="end" class="mono">GAME</text>
+</g>
 </svg>
