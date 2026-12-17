@@ -53,9 +53,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/v3/stats-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/v3/stats-light.svg">
-  <img alt="GitHub stats" src="assets/v3/stats-dark.svg" width="860">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/v3/stats-dark.svg?v=3">
+  <source media="(prefers-color-scheme: light)" srcset="assets/v3/stats-light.svg?v=3">
+  <img alt="GitHub stats" src="assets/v3/stats-dark.svg?v=3" width="860">
 </picture>
 
 </div>
@@ -65,9 +65,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/v3/languages-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/v3/languages-light.svg">
-  <img alt="Languages" src="assets/v3/languages-dark.svg" width="860">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/v3/languages-dark.svg?v=3">
+  <source media="(prefers-color-scheme: light)" srcset="assets/v3/languages-light.svg?v=3">
+  <img alt="Languages" src="assets/v3/languages-dark.svg?v=3" width="860">
 </picture>
 
 </div>
@@ -77,9 +77,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/v3/streak-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/v3/streak-light.svg">
-  <img alt="Contribution streak" src="assets/v3/streak-dark.svg" width="860">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/v3/streak-dark.svg?v=3">
+  <source media="(prefers-color-scheme: light)" srcset="assets/v3/streak-light.svg?v=3">
+  <img alt="Contribution streak" src="assets/v3/streak-dark.svg?v=3" width="860">
 </picture>
 
 </div>
@@ -90,11 +90,23 @@
 
 <a href="https://github.com/mohmedsrii123-lgtm?tab=repositories">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/v3/projects-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/v3/projects-light.svg">
-    <img alt="Projects" src="assets/v3/projects-dark.svg" width="860">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/v3/projects-dark.svg?v=3">
+    <source media="(prefers-color-scheme: light)" srcset="assets/v3/projects-light.svg?v=3">
+    <img alt="Featured projects" src="assets/v3/projects-dark.svg?v=3" width="860">
   </picture>
 </a>
+
+<p>
+  <strong>
+    <a href="https://github.com/mohmedsrii123-lgtm/bex-coffee-dakhla">Bex Coffee Dakhla</a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/mohmedsrii123-lgtm/brikoul-platform">Brikoul</a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/mohmedsrii123-lgtm/code-twin-portfolio">CodeTwin</a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/mohmedsrii123-lgtm/blade-of-shadows">Nasl Althilal</a>
+  </strong>
+</p>
 
 </div>
 
