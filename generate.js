@@ -1,6 +1,6 @@
 // Mohamed Srai — GitHub profile squares v3 generator (no dependencies)
 // Usage: node generate.js   (reads config.json, writes assets/v3/*.svg + README-v3.md)
-// With GITHUB_TOKEN set, stats/languages try the GitHub API; otherwise sample data from config is used and labeled.
+// With GITHUB_TOKEN set, stats/languages try the GitHub API; otherwise the real data from config is used.
 const fs = require('fs');
 const path = require('path');
 const cfg = JSON.parse(fs.readFileSync(path.join(__dirname, 'config.json'), 'utf8'));
