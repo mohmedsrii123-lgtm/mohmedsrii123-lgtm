@@ -41,9 +41,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/v3/stack-dark.svg?v=3?v=5">
-  <source media="(prefers-color-scheme: light)" srcset="assets/v3/stack-light.svg?v=3?v=5">
-  <img alt="Tech stack" src="assets/v3/stack-dark.svg?v=3?v=5" width="860">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/v3/stack-blue-dark.svg?v=5">
+  <source media="(prefers-color-scheme: light)" srcset="assets/v3/stack-blue-light.svg?v=5">
+  <img alt="Tech stack" src="assets/v3/stack-blue-dark.svg?v=5" width="860">
 </picture>
 
 </div>
