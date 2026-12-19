@@ -1,15 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="264" viewBox="0 0 860 264" role="img" aria-label="Links">
-<style>text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.mono{font-family:Consolas,'Liberation Mono',monospace;letter-spacing:2px}.pop{transform-box:fill-box;transform-origin:center;animation:pop .55s cubic-bezier(.2,1.35,.4,1) both}@keyframes pop{from{transform:scale(.85) translateY(8px);opacity:0}to{transform:scale(1) translateY(0);opacity:1}}.d1{animation-delay:.05s}.d2{animation-delay:.17s}.d3{animation-delay:.29s}.d4{animation-delay:.41s}</style>
-<defs><linearGradient id="ig" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FEDA75"/><stop offset=".45" stop-color="#FA7E1E"/><stop offset=".7" stop-color="#D62976"/><stop offset="1" stop-color="#962FBF"/></linearGradient><linearGradient id="sheen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".12"/><stop offset=".55" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient></defs>
-<rect x="1" y="1" width="858" height="262" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.5"/>
-<rect x="40" y="30" width="12" height="12" rx="3" fill="#FF2D20" class="pop d1"/>
-<text x="62" y="42" font-size="19" font-weight="700" fill="#FBF3EC">links</text>
-<text x="820" y="42" font-size="12" fill="#A98F8B" text-anchor="end" class="mono">07 / FIND ME ONLINE</text>
-<line x1="40" y1="62" x2="820" y2="62" stroke="#2E1A1C" stroke-width="1.5"/>
-<g>
-<g class="pop d1"><rect x="40" y="80" width="380" height="76" rx="12" fill="#1E1012" stroke="#3A2225"/><rect x="40" y="80" width="380" height="76" rx="12" fill="url(#sheen)"/><rect x="58" y="94" width="48" height="48" rx="13" fill="url(#ig)"/><rect x="68" y="104" width="28" height="28" rx="9" fill="none" stroke="#FFFFFF" stroke-width="3.5"/><circle cx="82" cy="118" r="7" fill="none" stroke="#FFFFFF" stroke-width="3.5"/><circle cx="90" cy="110" r="2.5" fill="#FFFFFF"/><text x="122" y="114" font-size="17" font-weight="700" fill="#FBF3EC">Instagram</text><text x="122" y="137" font-size="13.5" fill="#A98F8B">@med_sr01</text></g>
-<g class="pop d2"><rect x="440" y="80" width="380" height="76" rx="12" fill="#1E1012" stroke="#3A2225"/><rect x="440" y="80" width="380" height="76" rx="12" fill="url(#sheen)"/><rect x="458" y="94" width="48" height="48" rx="13" fill="#24292F"/><g transform="translate(464 100) scale(1.5)"><path fill="#FFFFFF" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></g><text x="522" y="114" font-size="17" font-weight="700" fill="#FBF3EC">GitHub</text><text x="522" y="137" font-size="13.5" fill="#A98F8B">@mohmedsrii123-lgtm</text></g>
-<g class="pop d3"><rect x="40" y="168" width="380" height="76" rx="12" fill="#1E1012" stroke="#3A2225"/><rect x="40" y="168" width="380" height="76" rx="12" fill="url(#sheen)"/><rect x="58" y="182" width="48" height="48" rx="13" fill="#0A66C2"/><text x="82" y="217" font-size="26" font-weight="800" fill="#FFFFFF" text-anchor="middle">in</text><text x="122" y="202" font-size="17" font-weight="700" fill="#FBF3EC">LinkedIn</text><text x="122" y="225" font-size="13.5" fill="#A98F8B">Mohamed Srai</text></g>
-<g class="pop d4"><rect x="440" y="168" width="380" height="76" rx="12" fill="#1E1012" stroke="#3A2225"/><rect x="440" y="168" width="380" height="76" rx="12" fill="url(#sheen)"/><rect x="458" y="182" width="48" height="48" rx="13" fill="#E01B24"/><rect x="467" y="194" width="30" height="23" rx="4" fill="none" stroke="#FFFFFF" stroke-width="3.5"/><path d="M469 198 L482 208 L495 198" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/><text x="522" y="202" font-size="17" font-weight="700" fill="#FBF3EC">Email</text><text x="522" y="225" font-size="13.5" fill="#A98F8B">mohmedsrii123@gmail.com</text></g>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="204" viewBox="0 0 860 204" role="img">
+<style>
+ text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+ .mono{font-family:'SF Mono',Consolas,'Liberation Mono',monospace}
+ .pop{transform-box:fill-box;transform-origin:center;animation:pop .45s cubic-bezier(.2,1.4,.4,1) both}
+ @keyframes pop{from{transform:scale(0);opacity:0}to{transform:scale(1);opacity:1}}
+ .fade{animation:fade .7s ease both}
+ @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+ .flip{transform-box:fill-box;transform-origin:center;animation:flip .6s ease both}
+ @keyframes flip{from{transform:scaleX(0);opacity:0}to{transform:scaleX(1);opacity:1}}
+ .rise{transform-box:fill-box;transform-origin:bottom;animation:rise .8s cubic-bezier(.2,1,.3,1) both}
+ @keyframes rise{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+ .draw{stroke-dasharray:600;stroke-dashoffset:600;animation:draw 1.4s ease both}
+ @keyframes draw{to{stroke-dashoffset:0}}
+ 
+</style>
+<rect x="1" y="1" width="858" height="202" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.5"/>
+<rect x="32" y="32" width="14" height="14" rx="3" fill="#FF2D2D" class="pop"/>
+<text x="56" y="46" font-size="21" font-weight="700" fill="#FBF3EC" class="fade">links</text><g class="flip" style="animation-delay:0ms">
+<rect x="32" y="72" width="188.5" height="104" rx="12" fill="#1E1012" stroke="#2E1A1C"/>
+<defs><linearGradient id="ig" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FEDA75"/><stop offset=".45" stop-color="#FA7E1E"/><stop offset=".7" stop-color="#D62976"/><stop offset="1" stop-color="#962FBF"/></linearGradient></defs><rect x="103.25" y="86" width="46" height="46" rx="13" fill="url(#ig)"/><rect x="112.25" y="95" width="28" height="28" rx="9" fill="none" stroke="#fff" stroke-width="3.5"/><circle cx="126.25" cy="109" r="7" fill="none" stroke="#fff" stroke-width="3.5"/><circle cx="134.25" cy="101" r="2.5" fill="#fff"/>
+<text x="126.25" y="152" font-size="15" font-weight="700" fill="#FBF3EC" text-anchor="middle">Instagram</text>
+<text x="126.25" y="169" font-size="11" fill="#A98F8B" text-anchor="middle">@med_sr01</text></g><g class="flip" style="animation-delay:130ms">
+<rect x="234.5" y="72" width="188.5" height="104" rx="12" fill="#1E1012" stroke="#2E1A1C"/>
+<rect x="305.75" y="86" width="46" height="46" rx="13" fill="#24292F"/><g transform="translate(311.75 92) scale(1.4166666666666667)"><path fill="#fff" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></g>
+<text x="328.75" y="152" font-size="15" font-weight="700" fill="#FBF3EC" text-anchor="middle">GitHub</text>
+<text x="328.75" y="169" font-size="11" fill="#A98F8B" text-anchor="middle">@mohmedsrii123-lgtm</text></g><g class="flip" style="animation-delay:260ms">
+<rect x="437" y="72" width="188.5" height="104" rx="12" fill="#1E1012" stroke="#2E1A1C"/>
+<rect x="508.25" y="86" width="46" height="46" rx="13" fill="#0A66C2"/><text x="531.25" y="119" font-size="26" font-weight="800" fill="#fff" text-anchor="middle">in</text>
+<text x="531.25" y="152" font-size="15" font-weight="700" fill="#FBF3EC" text-anchor="middle">LinkedIn</text>
+<text x="531.25" y="169" font-size="11" fill="#A98F8B" text-anchor="middle">Mohamed Srai</text></g><g class="flip" style="animation-delay:390ms">
+<rect x="639.5" y="72" width="188.5" height="104" rx="12" fill="#1E1012" stroke="#2E1A1C"/>
+<rect x="710.75" y="86" width="46" height="46" rx="13" fill="#FF2D2D"/><rect x="718.75" y="99" width="30" height="23" rx="4" fill="none" stroke="#fff" stroke-width="3.5"/><path d="M720.75 103 L733.75 113 L746.75 103" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>
+<text x="733.75" y="152" font-size="15" font-weight="700" fill="#FBF3EC" text-anchor="middle">Email</text>
+<text x="733.75" y="169" font-size="11" fill="#A98F8B" text-anchor="middle">mohmedsrii123@gmail.com</text></g>
 </svg>
