@@ -270,7 +270,6 @@ if(label==='GitHub')return `<rect x="${x}" y="${y}" width="${s}" height="${s}" r
 if(label==='Instagram')return `<defs><linearGradient id="ig" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FEDA75"/><stop offset=".45" stop-color="#FA7E1E"/><stop offset=".7" stop-color="#D62976"/><stop offset="1" stop-color="#962FBF"/></linearGradient></defs><rect x="${x}" y="${y}" width="${s}" height="${s}" rx="13" fill="url(#ig)"/><rect x="${c-14}" y="${m-14}" width="28" height="28" rx="9" fill="none" stroke="#fff" stroke-width="3.5"/><circle cx="${c}" cy="${m}" r="7" fill="none" stroke="#fff" stroke-width="3.5"/><circle cx="${c+8}" cy="${m-8}" r="2.5" fill="#fff"/>`;
 if(label==='LinkedIn')return `<rect x="${x}" y="${y}" width="${s}" height="${s}" rx="13" fill="#0A66C2"/><text x="${c}" y="${m+10}" font-size="26" font-weight="800" fill="#fff" text-anchor="middle">in</text>`;
 return `<rect x="${x}" y="${y}" width="${s}" height="${s}" rx="13" fill="${ACCENT}"/><rect x="${c-15}" y="${m-10}" width="30" height="23" rx="4" fill="none" stroke="#fff" stroke-width="3.5"/><path d="M${c-13} ${m-6} L${c} ${m+4} L${c+13} ${m-6}" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>`;}
-}
 
 /* Crisp Godot head (override v2) */
 function icon(name,x,y,s){const c=x+s/2,m=y+s/2;switch(name){
